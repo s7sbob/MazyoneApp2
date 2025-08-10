@@ -1,0 +1,12 @@
+android.applicationVariants.all { variant ->
+    def targetName = variant.name.capitalize()
+    def fontFiles = file("../../node_modules/react-native-vector-icons/Fonts")
+
+    if (fontFiles.exists()) {
+        copy {
+            from fontFiles
+            into "src/main/assets/fonts"
+            include "*.ttf"
+        }
+    }
+}

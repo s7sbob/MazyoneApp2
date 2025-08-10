@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+        maven { url "https://www.jitpack.io" }
+    }
+}
+
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
+
+rootProject.name = 'MazyOne'
+
+// علق هذين السطرين مؤقتاً
+// apply from: file("../node_modules/@react-native-community/cli-platform-android/native_modules.gradle")
+// applyNativeModulesSettingsGradle(settings)
